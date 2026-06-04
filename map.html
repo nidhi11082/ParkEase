@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Park Map</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<h2 style="text-align:center;">🗺 SmartPark Zones</h2>
+
+<div class="map-grid">
+
+  <div class="zone thrill" onclick="go(1)">🎢 Thrill Zone</div>
+  <div class="zone water" onclick="go(4)">💦 Water Zone</div>
+  <div class="zone family" onclick="go(3)">👨‍👩‍👧 Family Zone</div>
+  <div class="zone food">🍔 Food Court</div>
+
+</div>
+
+<script>
+function go(id){
+  localStorage.setItem("rideId",id);
+  window.location.href="booking.html";
+}
+</script>
+
+</body>
+</html>

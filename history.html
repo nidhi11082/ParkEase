@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>History</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<h1>📜 Booking History</h1>
+
+<div id="history"></div>
+
+<script>
+let data = JSON.parse(localStorage.getItem("bookings")) || [];
+
+let html = "";
+
+data.forEach(b => {
+    html += `<p>${b.rideName} | ₹${b.amount}</p>`;
+});
+
+document.getElementById("history").innerHTML = html;
+</script>
+
+</body>
+</html>

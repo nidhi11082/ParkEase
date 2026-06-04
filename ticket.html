@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HappyWave Ticket</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+<div class="ticket-air" id="ticketView"></div>
+
+<script>
+let data = JSON.parse(localStorage.getItem("ticketData"));
+
+if(data){
+
+    let ridesHTML = "";
+
+    data.rides.forEach(r=>{
+        ridesHTML += `
+            <div class="ticket-row">
+                <span>${r.name}</span>
+                <span>${r.time}</span>
+                <span>${r.seats}</span>
+            </div>
+        `;
+    });
+
+    document.getElementById("ticketView").innerHTML = `
+        <div class="ticket-left">
+            <h2>🎢 HappyWave</h2>
+            ${ridesHTML}
+            <h3>Total: ₹${data.total}</h3>
+        </div>
+    `;
+}
+</script>
+
+</body>
+</html>

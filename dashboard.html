@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>SmartPark</h2>
+    <button onclick="goBooking()">Book Ticket</button>
+    <button onclick="showStats()">Analytics</button>
+</div>
+
+<div class="main">
+
+    <h1>Dashboard</h1>
+
+    <div class="cards">
+        <div class="card" id="visitors">Visitors: 0</div>
+        <div class="card" id="revenue">Revenue: ₹0</div>
+        <div class="card" id="rides">Rides Active: 3</div>
+    </div>
+
+    <div id="data"></div>
+
+</div>
+
+<script src="js/db.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
